@@ -1,6 +1,9 @@
 function Navbar() {
   return (
-    <nav className="navbar">
+    <nav 
+ className="navbar"
+ data-aos="fade-down"
+>
       <h2>Ananya.</h2>
 
       <ul>

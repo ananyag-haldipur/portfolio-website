@@ -1,33 +1,37 @@
+import { FaEnvelope, FaGithub, FaLinkedin } from "react-icons/fa";
+
 function Contact() {
   return (
-    <section className="contact" id="contact">
+    <section
+ className="contact"
+ data-aos="fade-up"
+ id="contact">
       <h2>Contact</h2>
 
-      <p>Email: ananyaghaldipur@gmail.com</p>
-
-      <p>
-        LinkedIn:
-        <a
-          href="https://www.linkedin.com/in/ananya-haldipur-86a962352"
-          target="_blank"
-          rel="noreferrer"
-        >
-          {" "}
-          linkedin.com/in/ananya-haldipur-86a962352
+      <div className="contact-links">
+        <a href="mailto:ananyaghaldipur@gmail.com">
+          <FaEnvelope />
+          <span>ananyaghaldipur@gmail.com</span>
         </a>
-      </p>
 
-      <p>
-        GitHub:
         <a
           href="https://github.com/ananyag-haldipur"
           target="_blank"
           rel="noreferrer"
         >
-          {" "}
-          github.com/ananyag-haldipur
+          <FaGithub />
+          <span>GitHub</span>
         </a>
-      </p>
+
+        <a
+          href="https://linkedin.com/in/ananya-haldipur-86a962352"
+          target="_blank"
+          rel="noreferrer"
+        >
+          <FaLinkedin />
+          <span>LinkedIn</span>
+        </a>
+      </div>
     </section>
   );
 }
