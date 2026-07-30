@@ -4,7 +4,7 @@ A modern, responsive developer portfolio built to showcase my skills, projects, 
 
 ## 🚀 Live Portfolio
 
-Coming soon...
+https://ananya-portfolio-website-fd9f.vercel.app/
 
 ## 👩‍💻 About Me
 
