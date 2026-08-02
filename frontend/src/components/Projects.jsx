@@ -1,6 +1,12 @@
 import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
+import { useEffect } from "react";
 
 function Projects() {
+  useEffect(() => {
+  if (window.AOS) {
+    window.AOS.refresh();
+  }
+}, []);
   const projects = [
     {
       id: 1,
@@ -50,11 +56,20 @@ function Projects() {
   ];
 
   return (
-    <section className="projects" id="projects">
+    <section
+  className="projects"
+  id="projects"
+  data-aos="zoom-in-up"
+>
       <h2>Projects</h2>
 
       {projects.map((project) => (
-        <div className="project-card" key={project.id}>
+        <div
+  className="project-card"
+  key={project.id}
+  data-aos="fade-up"
+  data-aos-delay={project.id * 100}
+>
           <h3>{project.title}</h3>
 
           <div className="tech-badges">
